@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body style="--role-color: var(--admin)">
+  <header class="topbar">
+    <strong>Admin Dashboard</strong>
+    <div>
+      <span class="who"><span id="user-name"></span><span id="user-role" class="role-badge"></span></span>
+      <button id="logout-btn" class="btn btn-ghost" type="button">Logout</button>
+    </div>
+  </header>
+
+  <main>
+    <h1>Welcome, Admin</h1>
+    <p>Full access: manage users and see everything in the system.</p>
+    <div class="grid">
+      <div class="panel"><h2>Manage Users</h2><p>Add, edit, or remove accounts.</p></div>
+      <div class="panel"><h2>Assign Roles</h2><p>Change who is admin, staff, or student.</p></div>
+      <div class="panel"><h2>System Reports</h2><p>View activity across the whole system.</p></div>
+    </div>
+    <h2>All accounts</h2>
+    <table class="data">
+      <tr><th>Username</th><th>Name</th><th>Role</th></tr>
+      <tr><td>admin</td><td>Alex Admin</td><td>admin</td></tr>
+      <tr><td>staff</td><td>Sam Staff</td><td>staff</td></tr>
+      <tr><td>student</td><td>Stella Student</td><td>student</td></tr>
+    </table>
+  </main>
+
+  <script src="../js/auth.js"></script>
+  <script>requireRole("admin");</script>
+</body>
+</html>

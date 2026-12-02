@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body style="--role-color: var(--student)">
+  <header class="topbar">
+    <strong>Student Dashboard</strong>
+    <div>
+      <span class="who"><span id="user-name"></span><span id="user-role" class="role-badge"></span></span>
+      <button id="logout-btn" class="btn btn-ghost" type="button">Logout</button>
+    </div>
+  </header>
+
+  <main>
+    <h1>Welcome, Student</h1>
+    <p>View your own information and updates.</p>
+    <div class="grid">
+      <div class="panel"><h2>My Profile</h2><p>See your account details.</p></div>
+      <div class="panel"><h2>My Schedule</h2><p>Check your classes for the week.</p></div>
+      <div class="panel"><h2>Announcements</h2><p>Read updates from staff.</p></div>
+    </div>
+  </main>
+
+  <script src="../js/auth.js"></script>
+  <script>requireRole("student");</script>
+</body>
+</html>

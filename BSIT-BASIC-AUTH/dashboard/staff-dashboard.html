@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body style="--role-color: var(--staff)">
+  <header class="topbar">
+    <strong>Staff Dashboard</strong>
+    <div>
+      <span class="who"><span id="user-name"></span><span id="user-role" class="role-badge"></span></span>
+      <button id="logout-btn" class="btn btn-ghost" type="button">Logout</button>
+    </div>
+  </header>
+
+  <main>
+    <h1>Welcome, Staff</h1>
+    <p>Day-to-day work: manage records and help students.</p>
+    <div class="grid">
+      <div class="panel"><h2>Student Records</h2><p>View and update student information.</p></div>
+      <div class="panel"><h2>Post Announcements</h2><p>Share updates with students.</p></div>
+      <div class="panel"><h2>Review Requests</h2><p>Approve or decline student requests.</p></div>
+    </div>
+  </main>
+
+  <script src="../js/auth.js"></script>
+  <script>requireRole("staff");</script>
+</body>
+</html>
